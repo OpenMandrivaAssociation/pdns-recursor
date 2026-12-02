@@ -1,10 +1,10 @@
 Name:		pdns-recursor
 Version:	5.4.9
-Release:	1
+Release:	2
 Source0:	https://downloads.powerdns.com/releases/%{name}-%{version}.tar.xz
 Source1:	vendor.tar.xz
 Summary:	High-performance DNS recursor
-URL:		https://powerdns.com/recursor/
+URL:		https://www.powerdns.com/
 License:	GPL-2.0
 Group:		Servers
 BuildRequires:	autoconf
